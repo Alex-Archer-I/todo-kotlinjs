@@ -1,8 +1,8 @@
 package reactredux.containers
 
+import reactredux.app.store
 import kotlinx.html.*
 import kotlinx.html.js.*
-import reactredux.store
 import kotlinx.html.ButtonType
 import kotlinx.html.js.onSubmitFunction
 import org.w3c.dom.HTMLInputElement

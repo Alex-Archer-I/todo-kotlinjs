@@ -33,6 +33,8 @@ private val TodoItem = fc<TodoProps> { props ->
                 styledP {
                     css {
                         if (props.todo.completed) textDecoration(TextDecorationLine.lineThrough)
+                        put("text-align", "left")
+                        put("cursor", "pointer")
                     }
                     attrs.onClickFunction = { props.onClick() }
                     child(ReactMarkdown) {

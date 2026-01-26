@@ -3,6 +3,7 @@ package reactredux.pages
 import reactredux.components.filters
 import reactredux.containers.addTodo
 import reactredux.containers.visibleTodoList
+import reactredux.containers.Statistic
 import react.RBuilder
 import react.dom.br
 import react.router.dom.NavLink
@@ -34,6 +35,7 @@ fun RBuilder.toDoListPage() {
                         addTodo {}
                         filters()
                         visibleTodoList {}
+                        Statistic()
                         br {}
                         NavLink {
                             attrs.to = "/"

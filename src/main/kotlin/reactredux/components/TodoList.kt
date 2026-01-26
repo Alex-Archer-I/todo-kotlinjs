@@ -14,7 +14,7 @@ external interface TodoListProps : Props {
 @JsExport
 class TodoList(props: TodoListProps) : RComponent<TodoListProps, State>(props) {
     override fun RBuilder.render() {
-        ul {
+        ul("todo-list") {
             props.todos.forEach {
                 todo(
                     todo = it,
